@@ -2,7 +2,7 @@
 
 Karpathy 的 [LLM Wiki](https://gist.github.com/karpathy/442a6bf555914893e9891c11519de94f) 核心思想是：**让 LLM 增量构建并维护一个持久的 wiki**，而非简单的检索增强生成（RAG）。
 
-参考文章：[NikolaAI](三层架构包括：原始源（不可变）→ Wiki（LLM 生成的 markdown）→ Schema（配置文档指导行为）。)
+参考文章：[掘金](https://juejin.cn/post/7625563529491726378)
 
 ## 核心架构
 

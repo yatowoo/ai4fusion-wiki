@@ -1,9 +1,11 @@
 # AI4Fusion 文献调研
 
 ## 文献目录
-[聚变领域综合](./index-general.md)
+[聚变领域综合](./wiki/index-general.md)
 
-[ICRF/ICRH](./index-icrh.md)
+[ICRF/ICRH](./wiki/index-icrh.md)
+
+[LLM wiki介绍](./llm-wiki.md)
 
 ---
 
